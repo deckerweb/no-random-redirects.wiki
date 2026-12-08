@@ -4,6 +4,8 @@
 
 Version **0.1.0** · Plugin-Voraussetzungen **WordPress 7.0+**, **PHP 8.3+** · Zufallsweiterleitungen **ab WordPress 7.2**
 
+Erfolgreich mit WordPress 7.2 getestet.
+
 ## Downloads
 
 - [Plugin-ZIP](https://github.com/deckerweb/no-random-redirects/releases/download/v0.1.0/no-random-redirects-0.1.0.zip)

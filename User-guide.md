@@ -4,6 +4,8 @@
 
 Version **0.1.0** · Plugin requirements **WordPress 7.0+**, **PHP 8.3+** · Redirect feature **WordPress 7.2+**
 
+Successfully tested with WordPress 7.2.
+
 ## Downloads
 
 - [Plugin ZIP](https://github.com/deckerweb/no-random-redirects/releases/download/v0.1.0/no-random-redirects-0.1.0.zip)
