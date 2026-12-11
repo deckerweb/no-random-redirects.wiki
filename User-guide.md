@@ -48,7 +48,7 @@ Updates are manual. Upload the replacement plugin ZIP, replace the MU file, or u
 
 ## Video walkthrough
 
-[![Watch the English video on YouTube](https://i.ytimg.com/vi/ealDKMl2ybw/hqdefault.jpg)](https://www.youtube.com/watch?v=ealDKMl2ybw)
+[![Watch the English video on YouTube](https://raw.githubusercontent.com/deckerweb/no-random-redirects/main/assets/video-preview-en.svg)](https://www.youtube.com/watch?v=ealDKMl2ybw)
 
 ## FAQ by topic
 

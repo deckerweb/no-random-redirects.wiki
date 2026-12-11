@@ -48,7 +48,7 @@ Updates installierst du manuell über GitHub-Releases. Lade das neue Plugin-ZIP 
 
 ## Video-Anleitung
 
-[![Deutsche Video-Anleitung auf YouTube ansehen](https://i.ytimg.com/vi/zfI9spHxWew/hqdefault.jpg)](https://www.youtube.com/watch?v=zfI9spHxWew)
+[![Deutsche Video-Anleitung auf YouTube ansehen](https://raw.githubusercontent.com/deckerweb/no-random-redirects/main/assets/video-preview-de.svg)](https://www.youtube.com/watch?v=zfI9spHxWew)
 
 ## Fragen nach Themen
 
