@@ -46,6 +46,10 @@ After enabling or removing the plugin or snippet, go to **Settings → Permalink
 
 Updates are manual. Upload the replacement plugin ZIP, replace the MU file, or update your existing snippet with the matching download from GitHub Releases. To restore the WordPress feature, deactivate the regular plugin or snippet, or remove the MU file, then save permalinks again.
 
+## Video walkthrough
+
+[![Watch the English video on YouTube](https://i.ytimg.com/vi/ealDKMl2ybw/hqdefault.jpg)](https://www.youtube.com/watch?v=ealDKMl2ybw)
+
 ## FAQ by topic
 
 ### What happens to /random/?

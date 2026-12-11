@@ -46,6 +46,10 @@ Für Code Snippets, FluentSnippets und WPCode Lite gibt es auch eigene JSON-Impo
 
 Updates installierst du manuell über GitHub-Releases. Lade das neue Plugin-ZIP hoch, ersetze die MU-Datei oder aktualisiere das vorhandene Snippet mit der passenden Datei. Zum Wiedereinschalten der WordPress-Funktion deaktiviere das Plugin oder Snippet oder entferne die MU-Datei. Speichere danach erneut die Permalinks.
 
+## Video-Anleitung
+
+[![Deutsche Video-Anleitung auf YouTube ansehen](https://i.ytimg.com/vi/zfI9spHxWew/hqdefault.jpg)](https://www.youtube.com/watch?v=zfI9spHxWew)
+
 ## Fragen nach Themen
 
 ### Was passiert mit /random/?
